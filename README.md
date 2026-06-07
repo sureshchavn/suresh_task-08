@@ -1,16 +1,17 @@
-## Laundry Services Responsive Issue
-Develop a responsive page for the Laundry app we made in the previous Task.
+## Laundry Services Hamburger Menu in Mobile
+Develop a Hamburger Menu for the mobile view of the Laundry Web App.
 
 ## Problem Description:
-We made the Hero section of the laundry web app in a previous Task. 
-But that works fine only on desktop when opened on mobile or tablet it breaks the layout we need to fix that using media Queries.
+While making our website responsive in the last assignment we removed the links from the mobile version.
+Now we have to make a hamburger menu icon when user clicks, it should open a menu from the right side of the screen.
 
 ## Features
-- Responsive Navigation |Bar
+- Responsive Navigation Bar
 - Hero Section with Text and images
 - Mobile/Tablet Friendly Design
 - Desktop Layout support
 - CSS Flexbox Layout
+- Add hamburger in mobile view
 - Media Queries Responsiveness
 - Clean and Modern UI
 
